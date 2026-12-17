@@ -14,10 +14,10 @@ class Bio extends SoftwareDeveloper {
 
 class Skills extends SoftwareDeveloper {
   readonly languages = ['Java', 'JavaScript', 'Python', 'TypeScript', 'PHP'] as const;
-  readonly frontend  = ['React', 'Next.js', 'Angular', 'Tailwind CSS', 'Bootstrap'] as const;
-  readonly backend   = ['Node.js', 'Express'] as const;
+  readonly frontend  = ['React', 'Next.js', 'Angular', 'Tailwind CSS', 'Bootstrap', 'Gsap'] as const;
+  readonly backend   = ['Node.js', 'Express','Laravel'] as const;
   readonly databases = ['PostgreSQL', 'MySQL'] as const;
-  readonly tools     = ['Git', 'Docker'] as const;
+  readonly tools     = ['Git', 'Github', 'Docker'] as const;
 }
 
 export { Bio, Skills };
