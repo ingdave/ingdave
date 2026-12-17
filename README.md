@@ -5,14 +5,20 @@
 
 ```js
 import SoftwareDeveloper from 'ingDave';
+
 class Bio extends SoftwareDeveloper {
-  name     = 'David Tejada';
-  title    = 'Software Engineer';
-  location = 'Medellin, COL';
+  readonly name     = 'David Tejada';
+  readonly title    = 'Software Engineer';
+  readonly location = 'Medellín, COL';
 }
+
 class Skills extends SoftwareDeveloper {
-  languages  = ['Java','JavaScript', 'Python', 'React'];
-  databases  = ['PostgreSQL'];
-  frameworks = ['Tailwind', 'Bootstrap', 'Angular', 'Nexts.js', 'Express'];
+  readonly languages = ['Java', 'JavaScript', 'Python', 'TypeScript', 'PHP'] as const;
+  readonly frontend  = ['React', 'Next.js', 'Angular', 'Tailwind CSS', 'Bootstrap'] as const;
+  readonly backend   = ['Node.js', 'Express'] as const;
+  readonly databases = ['PostgreSQL', 'MySQL'] as const;
+  readonly tools     = ['Git', 'Docker'] as const;
 }
+
+export { Bio, Skills };
 ```
